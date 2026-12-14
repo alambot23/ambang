@@ -1,0 +1,59 @@
+name: ambang
+description: Aplikasi try out SKD CPNS.
+publish_to: none
+version: 0.2.0+2
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.35.0"
+
+# Versi dipin menurut pengetahuan penyusun dan belum diuji `pub get`.
+# Bila ada konflik: flutter pub upgrade --major-versions
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  ambang_core:
+    path: ../packages/core
+
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+
+  drift: ^2.26.0
+  drift_flutter: ^0.2.4
+
+  firebase_core: ^3.12.1
+  firebase_auth: ^5.5.1
+  google_sign_in: ^6.2.2
+
+  file_picker: ^8.1.7
+
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.14
+  drift_dev: ^2.26.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/soal_seed.json
+    - assets/exam_config.json
+    - assets/ikon/logo.png
+
+# Ikon aplikasi: jalankan `dart run flutter_launcher_icons` (sudah ada di tool/bangun_apk.*).
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/ikon/ikon.png
+  adaptive_icon_background: "#2F5D3A"
+  adaptive_icon_foreground: assets/ikon/ikon_depan.png
+  remove_alpha_ios: true

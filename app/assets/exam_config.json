@@ -1,0 +1,32 @@
+[
+  {
+    "id": "skd_cpns_2026_umum",
+    "nama": "SKD CPNS 2026, formasi umum",
+    "durasi_menit": 100,
+    "jumlah_twk": 30,
+    "jumlah_tiu": 35,
+    "jumlah_tkp": 45,
+    "poin_benar": 5,
+    "pg_twk": 65,
+    "pg_tiu": 80,
+    "pg_tkp": 166,
+    "toleransi_simpan_detik": 10,
+    "sumber": "KepmenPANRB Nomor 674 Tahun 2026 sebagaimana dilaporkan media nasional; belum diverifikasi ke salinan resmi",
+    "berlaku_tahun": 2026
+  },
+  {
+    "id": "latihan_mini",
+    "nama": "Latihan mini (soal contoh)",
+    "durasi_menit": 30,
+    "jumlah_twk": 8,
+    "jumlah_tiu": 10,
+    "jumlah_tkp": 6,
+    "poin_benar": 5,
+    "pg_twk": 20,
+    "pg_tiu": 25,
+    "pg_tkp": 23,
+    "toleransi_simpan_detik": 10,
+    "sumber": "Ambang disesuaikan secara proporsional dari ambang resmi agar bisa dilatih dengan 24 soal contoh. Bukan ambang SKD.",
+    "berlaku_tahun": 2026
+  }
+]

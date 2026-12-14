@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "990446475714",
+    "project_id": "ambangcpns",
+    "storage_bucket": "ambangcpns.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990446475714:android:b4089475fdf2dd8d16de5b",
+        "android_client_info": {
+          "package_name": "com.ambang"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "990446475714-k90l96o7tghde8o8kj4qde2otqp4d106.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2x8HYyWpGbzQ5ADF5n1TO39R1-KKuS1w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "990446475714-k90l96o7tghde8o8kj4qde2otqp4d106.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "990446475714-96gjfr48gh1emvaekpuqo397pksegcae.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "id.ambang.ambang"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990446475714:android:a2d2b5a2f5c5a64916de5b",
+        "android_client_info": {
+          "package_name": "id.ambang.ambang"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "990446475714-ja5me7nb8h56biickv01aiob7fbo06eg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "id.ambang.ambang",
+            "certificate_hash": "c335124807aa8126578b1202901b201e2ae8c1a0"
+          }
+        },
+        {
+          "client_id": "990446475714-k90l96o7tghde8o8kj4qde2otqp4d106.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2x8HYyWpGbzQ5ADF5n1TO39R1-KKuS1w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "990446475714-k90l96o7tghde8o8kj4qde2otqp4d106.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "990446475714-96gjfr48gh1emvaekpuqo397pksegcae.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "id.ambang.ambang"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

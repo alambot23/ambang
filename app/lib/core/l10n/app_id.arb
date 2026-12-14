@@ -1,0 +1,674 @@
+{
+  "@@locale": "id",
+  "namaAplikasi": "Ambang",
+  "berandaJudul": "Try out SKD CPNS",
+  "tombolMulai": "Mulai try out",
+  "tombolLanjutkan": "Lanjutkan",
+  "tombolBukaPaket": "Buka paket",
+  "tombolKumpulkan": "Kumpulkan jawaban",
+  "tombolTandaiRagu": "Tandai ragu",
+  "tombolSebelumnya": "Sebelumnya",
+  "tombolLanjut": "Lanjut",
+  "tombolLihatPembahasan": "Lihat pembahasan",
+  "tombolLatihTopikTerlemah": "Latih topik terlemah",
+  "dialogKumpul": "Masih ada {kosong} soal kosong dan {ragu} soal ditandai ragu. Kumpulkan sekarang?",
+  "@dialogKumpul": {
+    "placeholders": {
+      "kosong": {
+        "type": "int"
+      },
+      "ragu": {
+        "type": "int"
+      }
+    }
+  },
+  "jawabanTerkumpul": "Jawaban terkumpul",
+  "gagalKirim": "Jawaban belum terkirim ke server. Jawabanmu aman di perangkat ini, dan akan dikirim ulang otomatis.",
+  "waktuHabis": "Waktu habis. Jawabanmu sudah dikumpulkan.",
+  "riwayatKosong": "Belum ada riwayat. Kerjakan try out pertama untuk melihat skormu di sini.",
+  "paketTerkunci": "Paket ini untuk pengguna berbayar. Buka paket untuk mulai mengerjakan.",
+  "pernyataanHasilLulus": "Memenuhi ambang batas try out ini. Ini bukan jaminan lolos seleksi.",
+  "ringkasanSemuaMemenuhi": "Semua subtes memenuhi batas.",
+  "ringkasanDiBawahBatas": "{jumlah, plural, =1{Satu subtes di bawah batas.} other{{jumlah} subtes di bawah batas.}}",
+  "@ringkasanDiBawahBatas": {
+    "placeholders": {
+      "jumlah": {
+        "type": "int"
+      }
+    }
+  },
+  "tombolBatal": "Batal",
+  "tombolKeluar": "Keluar",
+  "tombolBeranda": "Beranda",
+  "tombolGrid": "Daftar soal",
+  "tombolCobaLagi": "Coba lagi",
+  "tombolMasukGoogle": "Masuk dengan Google",
+  "tombolMasukTamu": "Masuk sebagai tamu",
+  "masukKeterangan": "Try out SKD CPNS yang menunjukkan jarakmu ke tiga ambang batas.",
+  "firebaseBelumSiap": "Masuk dengan Google belum tersedia di build ini. Gunakan akun tamu.",
+  "galatMasuk": "Gagal masuk. Periksa koneksi internet lalu coba lagi.",
+  "galatMemuat": "Data tidak bisa dimuat. Tutup layar ini lalu buka lagi.",
+  "galatMemulai": "Try out tidak bisa dimulai. Coba lagi.",
+  "galatStartup": "Aplikasi gagal menyiapkan data soal.",
+  "menuLainnya": "Menu lainnya",
+  "menuAdmin": "Admin soal",
+  "menuKeluar": "Keluar akun",
+  "riwayatJudul": "Riwayat try out",
+  "riwayatPaketJudul": "Riwayat paket ini",
+  "paketKosong": "Belum ada paket untuk filter ini.",
+  "jenisSimulasiPenuh": "Simulasi penuh",
+  "jenisPerSubtes": "Per subtes",
+  "jenisPerTopik": "Per topik",
+  "statusBerjalan": "sedang berjalan",
+  "statusBelumDikerjakan": "belum dikerjakan",
+  "statusMemenuhi": "Memenuhi ambang",
+  "statusDiBawah": "Di bawah ambang",
+  "statusTerjawab": "Terjawab",
+  "statusRagu": "Ragu-ragu",
+  "statusBelum": "Belum dijawab",
+  "detailPaketJudul": "Detail paket",
+  "ambangJudul": "Ambang batas",
+  "modeJudul": "Mode",
+  "modeSimulasi": "Simulasi",
+  "modeLatihan": "Latihan",
+  "modeSimulasiKet": "Pembahasan baru muncul setelah kamu mengumpulkan jawaban.",
+  "modeLatihanKet": "Pembahasan muncul begitu kamu menjawab tiap soal.",
+  "judulUjianSimulasi": "Simulasi SKD",
+  "judulUjianLatihan": "Latihan SKD",
+  "gridJudul": "Daftar soal",
+  "dialogKumpulLengkap": "Semua soal sudah dijawab. Kumpulkan sekarang?",
+  "keluarUjianJudul": "Keluar dari ujian?",
+  "keluarUjianIsi": "Jawabanmu sudah tersimpan di perangkat ini. Waktu tetap berjalan.",
+  "hasilTitle": "Hasil",
+  "pembahasanJudul": "Pembahasan",
+  "pembahasanKosong": "Tidak ada soal untuk filter ini.",
+  "filterSemua": "Semua",
+  "filterSalah": "Salah",
+  "filterKosong": "Kosong",
+  "filterRagu": "Ragu-ragu",
+  "tidakDijawab": "Kamu tidak menjawab soal ini.",
+  "adminJudul": "Admin soal",
+  "adminTabImpor": "Impor",
+  "adminTabBank": "Bank soal",
+  "adminTabPaket": "Paket",
+  "imporPetunjuk": "Impor soal dari berkas JSON (format soal_seed.json) atau CSV (kolom: id, subtes, topik, level, stem, penjelasan, opsi_a sampai opsi_e, bobot_a sampai bobot_e; sumber dan status opsional). Lima opsi A sampai E, bobot sesuai subtes, penjelasan wajib diisi. Jika satu soal bermasalah, tidak ada soal yang disimpan.",
+  "imporPilihBerkas": "Pilih berkas JSON atau CSV",
+  "imporTempel": "Atau tempel JSON/CSV di sini",
+  "imporTombol": "Impor soal",
+  "statusSoalDraft": "draf",
+  "statusSoalReview": "ditinjau",
+  "statusSoalTerbit": "terbit",
+  "statusSoalPensiun": "pensiun",
+  "ubahStatus": "Ubah status",
+  "rakitJenis": "Jenis paket",
+  "rakitProfil": "Profil aturan",
+  "rakitSubtes": "Subtes",
+  "rakitTopik": "Topik",
+  "rakitMaks": "Jumlah soal maksimal (opsional)",
+  "rakitJudul": "Judul paket",
+  "rakitJudulWajib": "Judul paket wajib diisi.",
+  "rakitTombol": "Rakit paket",
+  "seedUlangJudul": "Muat ulang soal contoh?",
+  "seedUlangIsi": "Soal contoh dari aset dimuat ulang dan menimpa soal berid sama. Riwayat try out tidak dihapus.",
+  "seedUlangTombol": "Muat ulang soal contoh",
+  "seedUlangSelesai": "Soal contoh dimuat ulang.",
+  "ambangIsi": "Batas minimal: TWK {twk}, TIU {tiu}, TKP {tkp}. Ketiganya harus terpenuhi sekaligus.",
+  "@ambangIsi": {
+    "placeholders": {
+      "twk": {
+        "type": "int"
+      },
+      "tiu": {
+        "type": "int"
+      },
+      "tkp": {
+        "type": "int"
+      }
+    }
+  },
+  "batasLabel": "batas {batas}",
+  "@batasLabel": {
+    "placeholders": {
+      "batas": {
+        "type": "int"
+      }
+    }
+  },
+  "benarDari": "{benar} dari {jumlah} benar",
+  "@benarDari": {
+    "placeholders": {
+      "benar": {
+        "type": "int"
+      },
+      "jumlah": {
+        "type": "int"
+      }
+    }
+  },
+  "bobotOpsi": "bobot {bobot}",
+  "@bobotOpsi": {
+    "placeholders": {
+      "bobot": {
+        "type": "int"
+      }
+    }
+  },
+  "diAtasBatas": "Di atas batas {poin} poin",
+  "@diAtasBatas": {
+    "placeholders": {
+      "poin": {
+        "type": "int"
+      }
+    }
+  },
+  "hasilJudul": "Hasil {judul}",
+  "@hasilJudul": {
+    "placeholders": {
+      "judul": {
+        "type": "String"
+      }
+    }
+  },
+  "imporBerhasil": "{jumlah} soal diimpor",
+  "@imporBerhasil": {
+    "placeholders": {
+      "jumlah": {
+        "type": "int"
+      }
+    }
+  },
+  "imporGagal": "Impor dibatalkan: {jumlah} baris bermasalah. Tidak ada soal yang disimpan.",
+  "@imporGagal": {
+    "placeholders": {
+      "jumlah": {
+        "type": "int"
+      }
+    }
+  },
+  "imporSisaKesalahan": "Dan {jumlah} masalah lain tidak ditampilkan.",
+  "@imporSisaKesalahan": {
+    "placeholders": {
+      "jumlah": {
+        "type": "int"
+      }
+    }
+  },
+  "infoPaket": "{soal} soal, {menit} menit",
+  "@infoPaket": {
+    "placeholders": {
+      "soal": {
+        "type": "int"
+      },
+      "menit": {
+        "type": "int"
+      }
+    }
+  },
+  "jawabanmu": "Jawabanmu: {label}",
+  "@jawabanmu": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "kunciJawaban": "Kunci: {label}",
+  "@kunciJawaban": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "kurangPoin": "Kurang {poin} poin",
+  "@kurangPoin": {
+    "placeholders": {
+      "poin": {
+        "type": "int"
+      }
+    }
+  },
+  "kurangSetaraSoal": "Kurang {poin} poin, setara {soal} soal benar",
+  "@kurangSetaraSoal": {
+    "placeholders": {
+      "poin": {
+        "type": "int"
+      },
+      "soal": {
+        "type": "int"
+      }
+    }
+  },
+  "nilaiDari": "{nilai} dari {maks}",
+  "@nilaiDari": {
+    "placeholders": {
+      "nilai": {
+        "type": "int"
+      },
+      "maks": {
+        "type": "int"
+      }
+    }
+  },
+  "nomorSoal": "Soal {nomor}",
+  "@nomorSoal": {
+    "placeholders": {
+      "nomor": {
+        "type": "int"
+      }
+    }
+  },
+  "opsiSemantik": "Opsi {label}, {status, select, dipilih{dipilih} other{belum dipilih}}",
+  "@opsiSemantik": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "petakSemantik": "Soal {nomor}, {status}",
+  "@petakSemantik": {
+    "placeholders": {
+      "nomor": {
+        "type": "int"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "poinSoal": "{poin} poin",
+  "@poinSoal": {
+    "placeholders": {
+      "poin": {
+        "type": "int"
+      }
+    }
+  },
+  "posisiSoal": "{subtes}, soal {nomor} dari {total}",
+  "@posisiSoal": {
+    "placeholders": {
+      "subtes": {
+        "type": "String"
+      },
+      "nomor": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "rakitBerhasil": "Paket dirakit dengan {jumlah} soal.",
+  "@rakitBerhasil": {
+    "placeholders": {
+      "jumlah": {
+        "type": "int"
+      }
+    }
+  },
+  "rakitGagal": "Soal terbit {subtes} belum cukup: butuh {butuh}, tersedia {tersedia}. Impor soal atau terbitkan soal berstatus draf atau ditinjau.",
+  "@rakitGagal": {
+    "placeholders": {
+      "subtes": {
+        "type": "String"
+      },
+      "butuh": {
+        "type": "int"
+      },
+      "tersedia": {
+        "type": "int"
+      }
+    }
+  },
+  "selisihSebelumnya": "{selisih} dari percobaan sebelumnya",
+  "@selisihSebelumnya": {
+    "placeholders": {
+      "selisih": {
+        "type": "String"
+      }
+    }
+  },
+  "sisaWaktu": "sisa {waktu}",
+  "@sisaWaktu": {
+    "placeholders": {
+      "waktu": {
+        "type": "String"
+      }
+    }
+  },
+  "sisaWaktuSemantik": "Sisa waktu {menit} menit",
+  "@sisaWaktuSemantik": {
+    "placeholders": {
+      "menit": {
+        "type": "int"
+      }
+    }
+  },
+  "skorTotal": "Skor {total}",
+  "@skorTotal": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "statusSelesaiKali": "selesai {kali} kali",
+  "@statusSelesaiKali": {
+    "placeholders": {
+      "kali": {
+        "type": "int"
+      }
+    }
+  },
+  "totalSkor": "Total {total} dari {maks}",
+  "@totalSkor": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "maks": {
+        "type": "int"
+      }
+    }
+  },
+  "totalSoal": "{jumlah} soal",
+  "@totalSoal": {
+    "placeholders": {
+      "jumlah": {
+        "type": "int"
+      }
+    }
+  },
+  "statistikJudul": "Statistik belajar",
+  "statistikKosong": "Belum ada data. Selesaikan satu try out untuk melihat statistikmu.",
+  "statistikTren": "Akurasi tiap sesi",
+  "statistikTrenDeskripsi": "Grafik akurasi {n} sesi terakhir, dari yang paling lama ke terbaru.",
+  "@statistikTrenDeskripsi": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "statistikPerSubtes": "Akurasi per subtes",
+  "statistikPerTopik": "Akurasi per topik",
+  "statistikTerlemah": "Topik yang perlu dilatih",
+  "statistikTerlemahKosong": "Belum cukup data untuk menentukan topik terlemah. Kerjakan lebih banyak soal.",
+  "statistikRingkasTopik": "{persen}% · {jumlah} soal · rata-rata {detik} detik",
+  "@statistikRingkasTopik": {
+    "placeholders": {
+      "persen": {
+        "type": "int"
+      },
+      "jumlah": {
+        "type": "int"
+      },
+      "detik": {
+        "type": "int"
+      }
+    }
+  },
+  "statistikRingkasSubtes": "{persen}% · {jumlah} soal",
+  "@statistikRingkasSubtes": {
+    "placeholders": {
+      "persen": {
+        "type": "int"
+      },
+      "jumlah": {
+        "type": "int"
+      }
+    }
+  },
+  "tombolLatih": "Latih",
+  "tombolLatihTerlemah": "Latih topik terlemah",
+  "tombolStatistik": "Statistik",
+  "galatLatihan": "Belum ada soal terbit untuk topik ini.",
+  "adminTabLaporan": "Laporan",
+  "laporSoal": "Laporkan soal",
+  "laporJudul": "Laporkan soal ini",
+  "laporAlasanKunci": "Kunci jawaban salah",
+  "laporAlasanAmbigu": "Soal ambigu",
+  "laporAlasanTypo": "Salah ketik",
+  "laporAlasanLain": "Lainnya",
+  "laporCatatan": "Catatan (opsional)",
+  "laporKirim": "Kirim",
+  "laporTerkirim": "Laporan terkirim. Terima kasih.",
+  "laporKosong": "Tidak ada laporan baru.",
+  "laporSelesai": "Selesai",
+  "editorBaru": "Soal baru",
+  "editorUbah": "Ubah soal",
+  "editorTopik": "Topik",
+  "editorLevel": "Tingkat",
+  "editorStatus": "Status",
+  "editorStem": "Teks soal",
+  "editorOpsiKunci": "Pilihan jawaban (pilih satu kunci)",
+  "editorOpsiTkp": "Pilihan jawaban (bobot 1 sampai 5, tanpa kembar)",
+  "editorTeksOpsi": "Teks opsi {huruf}",
+  "editorKunci": "kunci",
+  "editorPenjelasan": "Pembahasan",
+  "editorSimpan": "Simpan soal",
+  "editorTersimpan": "Soal tersimpan.",
+  "editorGagal": "Soal belum bisa disimpan",
+  "@editorTeksOpsi": {
+    "placeholders": {
+      "huruf": {
+        "type": "String"
+      }
+    }
+  },
+  "menuCadangkan": "Cadangkan riwayat",
+  "menuPulihkan": "Pulihkan riwayat",
+  "cadanganTersimpan": "Cadangan tersimpan.",
+  "pulihHasil": "{sesi} sesi dipulihkan, {lewat} dilewati.",
+  "pulihGagal": "Berkas bukan cadangan Ambang yang valid.",
+  "@pulihHasil": {
+    "placeholders": {
+      "sesi": {
+        "type": "int"
+      },
+      "lewat": {
+        "type": "int"
+      }
+    }
+  },
+  "ujianHariIni": "Ujianmu hari ini. Semoga lancar.",
+  "hitungMundur": "{n} hari lagi menuju ujian",
+  "streakHari": "Belajar berturut-turut: {n} hari",
+  "targetHarian": "{n} dari {target} soal hari ini",
+  "soalHarianBuka": "Kerjakan soal harian",
+  "soalHarianLihat": "Lihat soal harian",
+  "soalHarianJudul": "Soal harian",
+  "harianBenar": "Jawabanmu benar.",
+  "harianSalah": "Jawabanmu belum tepat. Kuncinya {kunci}.",
+  "harianSatuKali": "Soal harian hanya dihitung sekali sehari, jadi pilih dengan teliti.",
+  "profilJudul": "Profil",
+  "profilNama": "Nama",
+  "profilFormasi": "Target formasi",
+  "profilTanggalUjian": "Tanggal ujian",
+  "profilBelumDiisi": "Belum diisi",
+  "profilHapusTanggal": "Hapus tanggal",
+  "profilTargetHarian": "Target soal per hari",
+  "profilTargetBantuan": "1 sampai 200. Dihitung dari semua soal yang kamu jawab hari ini.",
+  "profilTersimpan": "Profil tersimpan.",
+  "@hitungMundur": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@streakHari": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@targetHarian": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "@harianSalah": {
+    "placeholders": {
+      "kunci": {
+        "type": "String"
+      }
+    }
+  },
+  "navBeranda": "Beranda",
+  "navStatistik": "Statistik",
+  "navProfil": "Profil",
+  "sapaan": "Halo, {nama}!",
+  "@sapaan": {
+    "placeholders": {
+      "nama": {
+        "type": "String"
+      }
+    }
+  },
+  "sapaanTanpaNama": "Halo!",
+  "sapaanKet": "Siap berlatih hari ini?",
+  "apiHari": "{n}",
+  "@apiHari": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "apiSatuan": "hari berturut-turut",
+  "apiMenyala": "Api hari ini menyala!",
+  "apiBelum": "Jawab satu soal untuk menyalakan api hari ini.",
+  "apiInfoJudul": "Api belajar",
+  "apiInfoCara": "Jawab minimal satu soal setiap hari untuk menjaga api tetap menyala. Soal dari ujian, latihan, maupun soal harian semuanya dihitung.",
+  "apiInfoPutus": "Kalau satu hari terlewat, api padam dan hitungan kembali dari 1. Hari ini belum terlambat: api baru padam saat hari berganti.",
+  "apiRekor": "Rekor terpanjang: {n} hari",
+  "@apiRekor": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "apiTotal": "Total hari belajar: {n}",
+  "@apiTotal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "apiPekanJudul": "Pekan ini",
+  "tombolTutup": "Tutup",
+  "targetJudul": "Target hari ini",
+  "targetKet": "{n} dari {target} soal",
+  "@targetKet": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "targetTercapaiKet": "Target tercapai. Kerja bagus!",
+  "latihanCepat": "Latihan cepat",
+  "latihanCepatKet": "10 soal acak dari semua subtes, langsung dibahas setelah dijawab.",
+  "latihanCepatMulai": "Mulai latihan",
+  "paketSection": "Paket latihan",
+  "soalHarianKartu": "Soal harian",
+  "soalHarianKartuBelum": "Satu soal pilihan hari ini. Jawab untuk menjaga api.",
+  "soalHarianKartuSudah": "Sudah dikerjakan. Lihat pembahasannya.",
+  "harianLanjut": "Lanjut latihan soal",
+  "feedbackBenar": "Benar!",
+  "feedbackSalah": "Belum tepat",
+  "feedbackTkp": "Jawaban tercatat",
+  "kunciIs": "Kunci: {kunci}",
+  "@kunciIs": {
+    "placeholders": {
+      "kunci": {
+        "type": "String"
+      }
+    }
+  },
+  "profilAkun": "Akun",
+  "profilData": "Data dan cadangan",
+  "profilBelajar": "Rencana belajar",
+  "profilTamu": "Akun tamu",
+  "profilCadangKet": "Simpan atau pulihkan riwayat belajar sebagai berkas.",
+  "konfirmasiKeluarJudul": "Keluar dari akun?",
+  "konfirmasiKeluarIsi": "Data belajarmu tetap tersimpan di perangkat ini dan muncul lagi saat kamu masuk dengan akun yang sama.",
+  "konfirmasiPulihJudul": "Pulihkan dari cadangan?",
+  "konfirmasiPulihIsi": "Sesi di berkas cadangan akan digabung ke data di perangkat ini. Sesi yang sudah ada tidak ditimpa.",
+  "konfirmasiStatusJudul": "Ubah status soal?",
+  "konfirmasiStatusIsi": "Soal {id} akan menjadi \"{status}\". Soal yang tidak terbit tidak dipakai di sesi baru.",
+  "@konfirmasiStatusIsi": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "konfirmasiLaporJudul": "Tandai laporan selesai?",
+  "konfirmasiLaporIsi": "Laporan ini akan hilang dari antrean.",
+  "konfirmasiHapusTanggalJudul": "Hapus tanggal ujian?",
+  "konfirmasiHapusTanggalIsi": "Hitung mundur di beranda akan hilang sampai kamu mengisi tanggal lagi.",
+  "konfirmasiLatihanBaruJudul": "Mulai latihan baru?",
+  "konfirmasiLatihanBaruIsi": "Sesi latihan cepat yang belum selesai akan dilanjutkan, bukan dibuat ulang.",
+  "tombolYaKeluar": "Ya, keluar",
+  "tombolYaPulihkan": "Ya, pulihkan",
+  "tombolYaUbah": "Ya, ubah",
+  "tombolYaHapus": "Ya, hapus",
+  "tombolYaSelesai": "Ya, selesai",
+  "loginSlogan": "Latihan SKD CPNS, satu soal setiap hari.",
+  "statRingkasan": "Ringkasan",
+  "statTotalSoal": "Soal dijawab",
+  "statAkurasi": "Akurasi",
+  "statSesi": "Sesi selesai",
+  "statHariAktif": "Hari aktif",
+  "statPerSubtes": "Per subtes",
+  "statTopikLemah": "Perlu diperkuat",
+  "statTopikKuat": "Sudah kuat",
+  "statTren": "Skor tiap sesi",
+  "statKosong": "Belum ada data. Kerjakan satu latihan dulu supaya statistik muncul.",
+  "galatMasukSha": "Kemungkinan sidik jari SHA-1 aplikasi ini belum terdaftar di Firebase, atau google-services.json belum diunduh ulang.",
+  "tamuKet": "Tamu tidak memerlukan akun. Riwayat belajar hanya tersimpan di perangkat ini.",
+  "pengingatJudul": "Pengingat harian",
+  "pengingatKet": "Notifikasi untuk menjaga api belajar. Tidak muncul bila hari ini kamu sudah menjawab soal.",
+  "pengingatAktif": "Aktifkan pengingat",
+  "pengingatJam": "Jam pengingat",
+  "notifJudul": "Jangan biarkan apimu padam",
+  "notifApi": "Apimu sudah {n} hari. Jawab satu soal hari ini untuk menjaganya.",
+  "@notifApi": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "notifUmum": "Luangkan beberapa menit untuk satu soal hari ini.",
+  "ujianHariIniSingkat": "Hari ini",
+  "hariLagiSingkat": "H-{n}",
+  "@hariLagiSingkat": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "aturTanggalUjian": "Atur tanggal ujian"
+}

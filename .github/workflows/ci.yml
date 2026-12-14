@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  flutter:
+    name: Analyze, test, build Android
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Ambil font
+        run: ./tool/ambil_font.sh
+
+      - name: Pub get
+        run: |
+          (cd packages/core && flutter pub get)
+          (cd app && flutter pub get)
+
+      - name: Kode hasil generator (lokalisasi dan Drift)
+        working-directory: app
+        run: |
+          flutter gen-l10n
+          dart run build_runner build --delete-conflicting-outputs
+
+      - name: Analyze
+        run: |
+          (cd packages/core && flutter analyze)
+          (cd app && flutter analyze)
+
+      - name: Test
+        run: |
+          sudo apt-get update && sudo apt-get install -y libsqlite3-dev
+          (cd packages/core && flutter test --coverage)
+          (cd app && flutter test)
+
+      - name: Folder platform (bila belum di-commit)
+        working-directory: app
+        run: '[ -d android ] || flutter create . --platforms=android,ios --org id.ambang --project-name ambang'
+
+      - name: Build debug Android
+        working-directory: app
+        run: flutter build apk --debug

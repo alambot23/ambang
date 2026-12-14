@@ -1,0 +1,28 @@
+name: ambang_core
+description: Model, skoring, validasi soal, dan tema bersama untuk aplikasi Ambang dan panel admin.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  # File font diunduh oleh tool/ambil_font.sh (lisensi SIL OFL).
+  # Font variabel: bobot dipilih lewat FontVariation di AmbangTema.
+  fonts:
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Variable.ttf
+    - family: SourceSerif4
+      fonts:
+        - asset: assets/fonts/SourceSerif4-Variable.ttf

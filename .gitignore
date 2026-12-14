@@ -1,0 +1,36 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+coverage/
+pubspec_overrides.yaml
+*.iml
+.idea/
+.vscode/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Kode hasil generator
+**/l10n/gen/
+*.g.dart
+*.freezed.dart
+
+# Font diunduh oleh tool/ambil_font.sh
+packages/core/assets/fonts/*.ttf
+packages/core/assets/fonts/*.txt
+
+# Supabase lokal
+supabase/.branches/
+supabase/.temp/
+.env
+.env.*
+
+# APK hasil build dan kunci tanda tangan
+hasil/
+*.apk
+*.jks
+*.keystore
+app/android/key.properties
+
+# Log crash JVM
+hs_err_pid*.log

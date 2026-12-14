@@ -1,0 +1,890 @@
+[
+ {
+  "id": "twk-0001",
+  "subtes": "TWK",
+  "topik": "pilar_negara.pancasila",
+  "level": "sedang",
+  "stem": "Warga sebuah desa berbeda pendapat mengenai lokasi pembangunan balai desa. Kepala desa mengundang perwakilan setiap dusun, mendengarkan seluruh usulan, lalu bersama-sama menyepakati lokasi yang manfaatnya paling luas. Sikap tersebut paling sesuai dengan pengamalan sila ke-...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Pertama: Ketuhanan Yang Maha Esa",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "Kedua: Kemanusiaan yang adil dan beradab",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "Ketiga: Persatuan Indonesia",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "Keempat: Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+    "bobot": 5
+   },
+   {
+    "label": "E",
+    "teks": "Kelima: Keadilan sosial bagi seluruh rakyat Indonesia",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Mengundang perwakilan, mendengarkan usulan, dan mengambil keputusan bersama melalui musyawarah adalah pengamalan sila keempat.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "twk-0002",
+  "subtes": "TWK",
+  "topik": "pilar_negara.uud1945",
+  "level": "mudah",
+  "stem": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 telah diubah (diamandemen) sebanyak...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "dua kali, pada 1999 dan 2000",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "tiga kali, pada 1999 sampai 2001",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "empat kali, pada 1999 sampai 2002",
+    "bobot": 5
+   },
+   {
+    "label": "D",
+    "teks": "empat kali, pada 2000 sampai 2003",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "lima kali, pada 1999 sampai 2004",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Perubahan UUD 1945 dilakukan empat tahap oleh MPR: 1999, 2000, 2001, dan 2002.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "twk-0003",
+  "subtes": "TWK",
+  "topik": "pilar_negara.uud1945",
+  "level": "sedang",
+  "stem": "Ketentuan bahwa \"kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar\" terdapat dalam...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Pasal 1 ayat (2) UUD 1945",
+    "bobot": 5
+   },
+   {
+    "label": "B",
+    "teks": "Pasal 1 ayat (1) UUD 1945",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "Pasal 1 ayat (3) UUD 1945",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "Pasal 2 ayat (1) UUD 1945",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "Pasal 3 ayat (1) UUD 1945",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Pasal 1 ayat (2) memuat kedaulatan rakyat. Ayat (1) mengatur bentuk negara kesatuan berbentuk republik, dan ayat (3) menyatakan Indonesia adalah negara hukum.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "twk-0004",
+  "subtes": "TWK",
+  "topik": "bela_negara.dasar_hukum",
+  "level": "sedang",
+  "stem": "Seorang ASN mengikuti pelatihan dasar bela negara. Landasan konstitusional yang menegaskan hak dan kewajiban setiap warga negara untuk ikut serta dalam upaya pembelaan negara terdapat pada...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Pasal 27 ayat (1) UUD 1945",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "Pasal 28 UUD 1945",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "Pasal 29 ayat (2) UUD 1945",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "Pasal 31 ayat (1) UUD 1945",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "Pasal 27 ayat (3) UUD 1945",
+    "bobot": 5
+   }
+  ],
+  "penjelasan": "Pasal 27 ayat (3) menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Ayat (1) mengatur persamaan kedudukan dalam hukum dan pemerintahan, Pasal 29 tentang agama, dan Pasal 31 tentang pendidikan.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "twk-0005",
+  "subtes": "TWK",
+  "topik": "pilar_negara.bhinneka_tunggal_ika",
+  "level": "mudah",
+  "stem": "Semboyan \"Bhinneka Tunggal Ika\" yang tercantum pada lambang negara Garuda Pancasila diambil dari kitab...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Negarakertagama karya Mpu Prapanca",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "Sutasoma karya Mpu Tantular",
+    "bobot": 5
+   },
+   {
+    "label": "C",
+    "teks": "Pararaton",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "Arjunawiwaha karya Mpu Kanwa",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "Bharatayuddha karya Mpu Sedah dan Mpu Panuluh",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Frasa tersebut berasal dari kakawin Sutasoma karya Mpu Tantular pada masa Majapahit. Semboyan ini diatur dalam Pasal 36A UUD 1945 sebagai bagian dari lambang negara.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "twk-0006",
+  "subtes": "TWK",
+  "topik": "nasionalisme.sejarah_kemerdekaan",
+  "level": "sedang",
+  "stem": "Pada 18 Agustus 1945, lembaga yang mengesahkan UUD 1945 sebagai konstitusi pertama dan memilih Soekarno serta Mohammad Hatta sebagai presiden dan wakil presiden adalah...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Panitia Persiapan Kemerdekaan Indonesia (PPKI)",
+    "bobot": 5
+   },
+   {
+    "label": "B",
+    "teks": "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia (BPUPKI)",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "Komite Nasional Indonesia Pusat (KNIP)",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "Panitia Sembilan",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "Dewan Perwakilan Rakyat Sementara",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "PPKI bersidang pada 18 Agustus 1945 dan mengesahkan UUD 1945. BPUPKI bertugas menyusun rancangan sebelumnya, dan Panitia Sembilan merumuskan Piagam Jakarta pada 22 Juni 1945.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "twk-0007",
+  "subtes": "TWK",
+  "topik": "bahasa_indonesia.kata_baku",
+  "level": "mudah",
+  "stem": "Kelompok kata berikut yang seluruhnya merupakan kata baku adalah...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "apotik, risiko, analisis",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "apotek, risiko, analisis",
+    "bobot": 5
+   },
+   {
+    "label": "C",
+    "teks": "apotek, resiko, analisis",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "apotek, risiko, analisa",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "apotik, resiko, analisa",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Bentuk baku: apotek, risiko, analisis. Bentuk tidak baku: apotik, resiko, analisa.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "twk-0008",
+  "subtes": "TWK",
+  "topik": "integritas.gratifikasi",
+  "level": "sedang",
+  "stem": "Seorang ASN di dinas perizinan menerima kiriman parsel bernilai besar dari pemohon sehari setelah izin pemohon terbit. Pemohon menyebutnya \"ucapan terima kasih\". Sikap yang paling sesuai dengan nilai integritas adalah...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Menerimanya karena izin sudah terbit dan tidak ada permintaan sebelumnya",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "Menerimanya, lalu membagikannya ke seluruh rekan agar tidak dianggap milik pribadi",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "Menolaknya; bila sudah telanjur diterima, melaporkannya sebagai gratifikasi ke KPK atau unit pengendalian gratifikasi instansi dalam batas waktu yang ditentukan",
+    "bobot": 5
+   },
+   {
+    "label": "D",
+    "teks": "Menyimpannya dulu dan mengembalikannya hanya jika ada yang mempermasalahkan",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "Menerimanya asalkan dicatat dalam buku harian pribadi",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Pemberian yang berkaitan dengan jabatan dan layanan publik berpotensi gratifikasi. Penerima wajib menolak, atau melaporkan paling lambat 30 hari kerja sejak diterima. Pemberian setelah layanan selesai tetap berpotensi konflik kepentingan.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tiu-0001",
+  "subtes": "TIU",
+  "topik": "verbal.antonim",
+  "level": "mudah",
+  "stem": "Antonim kata KONKRET adalah...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "nyata",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "padat",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "pasti",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "jelas",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "abstrak",
+    "bobot": 5
+   }
+  ],
+  "penjelasan": "Konkret berarti nyata dan dapat diamati. Lawan katanya adalah abstrak.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tiu-0002",
+  "subtes": "TIU",
+  "topik": "verbal.analogi",
+  "level": "mudah",
+  "stem": "KOMPAS : ARAH = TERMOMETER : ...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "panas",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "suhu",
+    "bobot": 5
+   },
+   {
+    "label": "C",
+    "teks": "demam",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "air raksa",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "cuaca",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Kompas adalah alat untuk menunjukkan arah, termometer adalah alat untuk mengukur suhu. Hubungannya: alat dan besaran yang diukurnya.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tiu-0003",
+  "subtes": "TIU",
+  "topik": "logika.silogisme",
+  "level": "sedang",
+  "stem": "Premis 1: Semua pegawai yang lulus diklat mendapat sertifikat.\nPremis 2: Dodi tidak mendapat sertifikat.\nKesimpulan yang pasti benar adalah...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Dodi lulus diklat",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "Dodi tidak ikut diklat",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "Dodi pegawai yang kurang disiplin",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "Dodi tidak lulus diklat",
+    "bobot": 5
+   },
+   {
+    "label": "E",
+    "teks": "Semua pegawai yang mendapat sertifikat lulus diklat",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Bila lulus diklat maka mendapat sertifikat. Dodi tidak mendapat sertifikat, maka ia pasti tidak lulus diklat (modus tollens). Ia bisa saja ikut diklat tetapi tidak lulus, sehingga B belum tentu benar. E adalah kebalikan premis 1 dan tidak dapat disimpulkan.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tiu-0004",
+  "subtes": "TIU",
+  "topik": "logika.penalaran_urutan",
+  "level": "sedang",
+  "stem": "Lima orang mengantre di loket. Gita berada di depan Dian, Dian di depan Eko, Hana tepat di belakang Eko, dan Fani berada di belakang Hana. Siapa yang berada pada urutan ketiga dari depan?",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Gita",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "Dian",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "Eko",
+    "bobot": 5
+   },
+   {
+    "label": "D",
+    "teks": "Hana",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "Fani",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Urutan dari depan: Gita, Dian, Eko, Hana, Fani. Urutan ketiga adalah Eko.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tiu-0005",
+  "subtes": "TIU",
+  "topik": "logika.pola_huruf",
+  "level": "sedang",
+  "stem": "Lanjutkan pola berikut: B, D, G, K, P, ...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "U",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "W",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "X",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "V",
+    "bobot": 5
+   },
+   {
+    "label": "E",
+    "teks": "T",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Posisi huruf dalam alfabet: 2, 4, 7, 11, 16. Selisihnya +2, +3, +4, +5, sehingga selisih berikutnya +6: 16 + 6 = 22, yaitu huruf V.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tiu-0006",
+  "subtes": "TIU",
+  "topik": "numerik.deret",
+  "level": "sedang",
+  "stem": "Lanjutkan deret berikut: 2, 5, 11, 23, 47, ...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "93",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "95",
+    "bobot": 5
+   },
+   {
+    "label": "C",
+    "teks": "96",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "97",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "99",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Pola: kalikan 2 lalu tambah 1. 2→5, 5→11, 11→23, 23→47, maka 47 x 2 + 1 = 95.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tiu-0007",
+  "subtes": "TIU",
+  "topik": "numerik.aritmetika",
+  "level": "sedang",
+  "stem": "Harga sebuah baju Rp200.000. Toko memberi diskon 25%, lalu memberi diskon tambahan 10% dari harga setelah diskon pertama. Berapa harga akhir baju tersebut?",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Rp120.000",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "Rp130.000",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "Rp135.000",
+    "bobot": 5
+   },
+   {
+    "label": "D",
+    "teks": "Rp140.000",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "Rp150.000",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Setelah diskon 25%: 200.000 x 0,75 = 150.000. Setelah diskon 10%: 150.000 x 0,9 = 135.000. Jawaban Rp130.000 muncul bila kedua diskon dijumlahkan menjadi 35%, yang keliru karena diskon kedua dihitung dari harga baru.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tiu-0008",
+  "subtes": "TIU",
+  "topik": "numerik.soal_cerita",
+  "level": "sulit",
+  "stem": "Andi bersepeda dari kota A ke kota B sejauh 60 km dengan kecepatan 20 km/jam. Pulangnya ia menempuh jalur yang sama dengan kecepatan 30 km/jam. Berapa kecepatan rata-rata Andi selama perjalanan pergi dan pulang?",
+  "options": [
+   {
+    "label": "A",
+    "teks": "24 km/jam",
+    "bobot": 5
+   },
+   {
+    "label": "B",
+    "teks": "25 km/jam",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "26 km/jam",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "27 km/jam",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "30 km/jam",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Waktu pergi 60 : 20 = 3 jam, waktu pulang 60 : 30 = 2 jam. Jarak total 120 km, waktu total 5 jam, sehingga kecepatan rata-rata 120 : 5 = 24 km/jam. Rata-rata hitung 25 km/jam adalah jebakan umum.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tiu-0009",
+  "subtes": "TIU",
+  "topik": "numerik.pekerjaan",
+  "level": "sedang",
+  "stem": "Rina dapat menyelesaikan satu pekerjaan sendirian dalam 12 hari, sedangkan Budi dalam 6 hari. Jika keduanya bekerja bersama, pekerjaan itu selesai dalam...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "3 hari",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "4 hari",
+    "bobot": 5
+   },
+   {
+    "label": "C",
+    "teks": "5 hari",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "6 hari",
+    "bobot": 0
+   },
+   {
+    "label": "E",
+    "teks": "9 hari",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Per hari Rina mengerjakan 1/12 dan Budi 1/6 = 2/12. Bersama: 3/12 = 1/4 pekerjaan per hari, sehingga selesai dalam 4 hari.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tiu-0010",
+  "subtes": "TIU",
+  "topik": "numerik.rata_rata",
+  "level": "sedang",
+  "stem": "Rata-rata nilai ujian 8 siswa adalah 72. Setelah seorang siswa baru bergabung dan nilainya dimasukkan, rata-rata menjadi 74. Berapa nilai siswa baru tersebut?",
+  "options": [
+   {
+    "label": "A",
+    "teks": "82",
+    "bobot": 0
+   },
+   {
+    "label": "B",
+    "teks": "86",
+    "bobot": 0
+   },
+   {
+    "label": "C",
+    "teks": "88",
+    "bobot": 0
+   },
+   {
+    "label": "D",
+    "teks": "90",
+    "bobot": 5
+   },
+   {
+    "label": "E",
+    "teks": "92",
+    "bobot": 0
+   }
+  ],
+  "penjelasan": "Jumlah awal 8 x 72 = 576. Jumlah baru 9 x 74 = 666. Nilai siswa baru 666 - 576 = 90.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tkp-0001",
+  "subtes": "TKP",
+  "topik": "pelayanan_publik",
+  "level": "sedang",
+  "stem": "Anda petugas loket di kantor pelayanan. Seorang warga lanjut usia datang tanpa membawa salah satu berkas persyaratan, lalu mulai marah karena sudah lama menunggu. Antrean di belakangnya masih panjang. Tindakan Anda adalah...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Menjelaskan bahwa aturan tidak bisa diubah dan meminta warga tidak marah-marah",
+    "bobot": 1
+   },
+   {
+    "label": "B",
+    "teks": "Menenangkan warga, menjelaskan berkas yang kurang, dan membantu mencari cara tercepat melengkapinya, misalnya menunjukkan layanan daring atau tempat mencetak",
+    "bobot": 5
+   },
+   {
+    "label": "C",
+    "teks": "Menyarankan warga datang di hari lain karena antrean sedang panjang",
+    "bobot": 2
+   },
+   {
+    "label": "D",
+    "teks": "Menjelaskan berkas yang kurang lalu mempersilakan warga kembali setelah melengkapinya",
+    "bobot": 4
+   },
+   {
+    "label": "E",
+    "teks": "Meminta rekan melayani warga tersebut sementara Anda melayani antrean berikutnya",
+    "bobot": 3
+   }
+  ],
+  "penjelasan": "Skor tertinggi pada pilihan yang tetap menghormati warga, menjelaskan persoalan, dan membantu mencari jalan keluar. Mengalihkan ke rekan tanpa penjelasan (3) atau meminta datang lain hari (2) tidak menyelesaikan kebutuhan warga. Menjawab dengan menegaskan aturan secara kaku (1) paling rendah.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tkp-0002",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "level": "sedang",
+  "stem": "Atasan meminta sebuah laporan selesai besok pagi, padahal Anda juga memiliki tugas lain dengan tenggat yang sama. Anda menyadari keduanya tidak mungkin selesai tepat waktu. Tindakan Anda adalah...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Menyampaikan kondisi kepada atasan, menjelaskan tugas yang sedang dikerjakan, dan mengusulkan prioritas atau penyesuaian tenggat",
+    "bobot": 5
+   },
+   {
+    "label": "B",
+    "teks": "Mengerjakan keduanya sampai larut malam tanpa memberi tahu siapa pun",
+    "bobot": 3
+   },
+   {
+    "label": "C",
+    "teks": "Mengerjakan laporan atasan lebih dulu, lalu memberi tahu pemilik tugas lain bahwa pekerjaan akan terlambat",
+    "bobot": 4
+   },
+   {
+    "label": "D",
+    "teks": "Mengerjakan tugas yang paling mudah lebih dulu dan menunggu atasan menanyakan perkembangan",
+    "bobot": 1
+   },
+   {
+    "label": "E",
+    "teks": "Meminta rekan mengerjakan salah satu tugas tanpa memberi tahu atasan",
+    "bobot": 2
+   }
+  ],
+  "penjelasan": "Komunikasi dini dan usulan prioritas (5) adalah sikap profesional. Mendahulukan tugas atasan lalu memberi kabar (4) masih bertanggung jawab. Memaksakan diri tanpa melapor (3) berisiko pada mutu. Mengalihkan tugas tanpa izin (2) dan pasif (1) paling rendah.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tkp-0003",
+  "subtes": "TKP",
+  "topik": "anti_radikalisme",
+  "level": "sedang",
+  "stem": "Dalam grup WhatsApp kantor, seorang rekan sering mengirim pesan yang merendahkan suku dan agama tertentu, dan beberapa orang menanggapinya dengan tertawa. Tindakan Anda adalah...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Diam saja karena bukan urusan Anda",
+    "bobot": 1
+   },
+   {
+    "label": "B",
+    "teks": "Mengingatkan secara terbuka di grup agar pesan semacam itu dihentikan",
+    "bobot": 4
+   },
+   {
+    "label": "C",
+    "teks": "Menegur rekan itu secara pribadi dengan santun, mengingatkan etika dan aturan ASN, dan melapor ke atasan bila berulang",
+    "bobot": 5
+   },
+   {
+    "label": "D",
+    "teks": "Keluar dari grup agar tidak terlibat",
+    "bobot": 2
+   },
+   {
+    "label": "E",
+    "teks": "Menyimpan bukti dan melapor ke atasan tanpa menegur lebih dulu",
+    "bobot": 3
+   }
+  ],
+  "penjelasan": "Teguran pribadi yang santun disertai eskalasi bila berulang (5) menjaga hubungan sekaligus menegakkan nilai. Teguran terbuka (4) efektif tetapi berisiko mempermalukan. Langsung melapor (3) melewati langkah pembinaan. Menghindar (2) dan membiarkan (1) tidak menyelesaikan masalah.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tkp-0004",
+  "subtes": "TKP",
+  "topik": "tik",
+  "level": "sedang",
+  "stem": "Anda menerima email yang mengaku dari bagian kepegawaian dan meminta Anda memperbarui kata sandi akun kantor melalui sebuah tautan. Alamat pengirimnya tampak janggal. Tindakan Anda adalah...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Memperbarui kata sandi melalui tautan itu agar akun tidak diblokir",
+    "bobot": 1
+   },
+   {
+    "label": "B",
+    "teks": "Membuka tautan, tetapi tidak memasukkan kata sandi",
+    "bobot": 2
+   },
+   {
+    "label": "C",
+    "teks": "Tidak mengeklik tautan, lalu menghapus email tersebut",
+    "bobot": 3
+   },
+   {
+    "label": "D",
+    "teks": "Memastikan keaslian email melalui saluran resmi bagian kepegawaian sebelum mengeklik apa pun",
+    "bobot": 4
+   },
+   {
+    "label": "E",
+    "teks": "Tidak mengeklik tautan, melaporkan email ke tim TI, dan mengingatkan rekan agar waspada",
+    "bobot": 5
+   }
+  ],
+  "penjelasan": "Melaporkan ke tim TI dan memperingatkan rekan (5) mencegah korban lain. Memverifikasi lewat saluran resmi (4) aman tetapi tidak membantu pencegahan. Menghapus saja (3) menyelesaikan urusan sendiri. Membuka tautan (2) sudah berisiko, dan mengikuti tautan (1) paling berbahaya.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tkp-0005",
+  "subtes": "TKP",
+  "topik": "jejaring_kerja",
+  "level": "sedang",
+  "stem": "Anda ditugaskan dalam tim lintas unit. Salah satu anggota dari unit lain tidak responsif, dan bagian pekerjaannya menghambat seluruh tim. Tindakan Anda adalah...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Menunggu sampai ia menyelesaikan bagiannya sendiri",
+    "bobot": 1
+   },
+   {
+    "label": "B",
+    "teks": "Melapor langsung kepada atasan unitnya tanpa menghubunginya lebih dulu",
+    "bobot": 3
+   },
+   {
+    "label": "C",
+    "teks": "Menghubunginya langsung untuk menanyakan kendala dan menawarkan bantuan, lalu membahasnya dengan ketua tim bila tetap terhambat",
+    "bobot": 5
+   },
+   {
+    "label": "D",
+    "teks": "Mengambil alih bagiannya agar tugas tepat waktu tanpa memberi tahu siapa pun",
+    "bobot": 2
+   },
+   {
+    "label": "E",
+    "teks": "Membahas keterlambatan dalam rapat tim agar disepakati jadwal baru",
+    "bobot": 4
+   }
+  ],
+  "penjelasan": "Menanyakan kendala dan menawarkan bantuan (5) menjaga hubungan kerja dan mencari akar masalah. Membahasnya di rapat tim (4) terbuka tetapi kurang personal. Melapor ke atasan unitnya (3) melompati komunikasi langsung. Mengambil alih diam-diam (2) dan menunggu (1) tidak menyelesaikan masalah.",
+  "sumber": "original",
+  "status": "review"
+ },
+ {
+  "id": "tkp-0006",
+  "subtes": "TKP",
+  "topik": "profesionalisme.integritas",
+  "level": "sulit",
+  "stem": "Anda mengetahui kepala seksi Anda memakai kendaraan dinas untuk keperluan keluarga pada akhir pekan. Tindakan Anda adalah...",
+  "options": [
+   {
+    "label": "A",
+    "teks": "Membiarkan saja karena atasan lebih berpengalaman",
+    "bobot": 1
+   },
+   {
+    "label": "B",
+    "teks": "Menegur kepala seksi secara pribadi bahwa tindakan itu melanggar aturan",
+    "bobot": 4
+   },
+   {
+    "label": "C",
+    "teks": "Memastikan fakta terlebih dahulu, lalu melaporkannya melalui saluran pengaduan resmi instansi",
+    "bobot": 5
+   },
+   {
+    "label": "D",
+    "teks": "Mengunggah foto kendaraan tersebut ke media sosial",
+    "bobot": 2
+   },
+   {
+    "label": "E",
+    "teks": "Menceritakannya kepada rekan-rekan agar menjadi perhatian bersama",
+    "bobot": 3
+   }
+  ],
+  "penjelasan": "Memverifikasi fakta lalu memakai saluran resmi (5) melindungi pelapor dan prosesnya sah. Menegur langsung (4) berani tetapi berisiko membuat atasan membela diri. Bergosip (3) tidak menyelesaikan masalah, mengunggah ke media sosial (2) melanggar etika dan prosedur, dan membiarkan (1) menyalahi integritas.",
+  "sumber": "original",
+  "status": "review"
+ }
+]
