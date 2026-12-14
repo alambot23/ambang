@@ -1,21 +1,5 @@
 <div align="center">
 
-<img src="docs/assets/banner.gif" alt="AMBANG" width="720">
-
-### `> TRY OUT SKD CPNS // LEVEL UP SEBELUM HARI-H_`
-
-![Flutter](https://img.shields.io/badge/FLUTTER-3.35+-467A4C?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/DART-3.8-2F3437?style=for-the-badge&logo=dart&logoColor=white)
-![SQLite](https://img.shields.io/badge/LOCAL--FIRST-SQLITE-3F6E94?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/AUTH-FIREBASE-E0B64A?style=for-the-badge&logo=firebase&logoColor=black)
-![Android](https://img.shields.io/badge/ANDROID-6.0+-467A4C?style=for-the-badge&logo=android&logoColor=white)
-
-`▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓`
-
-**[ ⬇ UNDUH APK ](../../releases)** &nbsp;·&nbsp; **[ 📖 DOKUMENTASI ](docs/)** &nbsp;·&nbsp; **[ 🐞 LAPOR BUG ](../../issues)**
-
-</div>
-
 ---
 
 ## `[ 00 ]` APA ITU AMBANG?
@@ -26,37 +10,32 @@
 
 <div align="center">
 
-<img src="docs/assets/ambang_bar.gif" alt="Ilustrasi tiga batang ambang" width="520">
-
-</div>
-<div align="center"><sub>↑ ilustrasi tiga batang ambang: garis kuning = batas, hijau = lolos, merah = kurang</sub></div>
-
 ---
 
 ## `[ 01 ]` FITUR
 
-| | Modul | Keterangan |
-|:-:|---|---|
-| 🎮 | **Simulasi SKD** | 110 soal (30 TWK · 35 TIU · 45 TKP), 100 menit, format mirip CAT BKN |
-| ⚡ | **Latihan cepat** | 10 soal acak, pembahasan langsung setelah menjawab |
-| 🎯 | **Tiga batang ambang** | Skor vs batas tiap subtes + selisih dalam satuan soal |
-| 🧠 | **Pembahasan** | Filter salah / kosong / ragu, bobot semua opsi TKP, lapor soal |
-| 🎲 | **Soal acak** | Beda untuk tiap pengguna; soal yang belum pernah dijawab didahulukan |
-| 📊 | **Statistik** | Akurasi per subtes & topik, tren skor, topik terlemah → langsung latih |
-| 🔥 | **Api belajar** | Streak harian, target harian, soal harian, hitung mundur ujian |
-| 🔔 | **Pengingat** | Notifikasi lokal harian, jam bisa diatur |
-| 💾 | **Cadangan** | Ekspor / pulihkan riwayat belajar (JSON) |
-| 🛡️ | **Tahan banting** | Jawaban tersimpan otomatis; aplikasi dimatikan paksa pun aman |
+|      | Modul                        | Keterangan                                                              |
+| :--: | ---------------------------- | ----------------------------------------------------------------------- |
+|  🎮  | **Simulasi SKD**       | 110 soal (30 TWK · 35 TIU · 45 TKP), 100 menit, format mirip CAT BKN  |
+|  ⚡  | **Latihan cepat**      | 10 soal acak, pembahasan langsung setelah menjawab                      |
+|  🎯  | **Tiga batang ambang** | Skor vs batas tiap subtes + selisih dalam satuan soal                   |
+|  🧠  | **Pembahasan**         | Filter salah / kosong / ragu, bobot semua opsi TKP, lapor soal          |
+|  🎲  | **Soal acak**          | Beda untuk tiap pengguna; soal yang belum pernah dijawab didahulukan    |
+|  📊  | **Statistik**          | Akurasi per subtes & topik, tren skor, topik terlemah → langsung latih |
+|  🔥  | **Api belajar**        | Streak harian, target harian, soal harian, hitung mundur ujian          |
+|  🔔  | **Pengingat**          | Notifikasi lokal harian, jam bisa diatur                                |
+|  💾  | **Cadangan**           | Ekspor / pulihkan riwayat belajar (JSON)                                |
+| 🛡️ | **Tahan banting**      | Jawaban tersimpan otomatis; aplikasi dimatikan paksa pun aman           |
 
 ---
 
 ## `[ 02 ]` ATURAN SKD YANG DIPAKAI
 
-| Subtes | Soal | Nilai maks | Passing grade |
-|---|:-:|:-:|:-:|
-| TWK | 30 | 150 | **65** |
-| TIU | 35 | 175 | **80** |
-| TKP | 45 | 225 | **166** |
+| Subtes          |     Soal     |  Nilai maks  |      Passing grade      |
+| --------------- | :-----------: | :-----------: | :----------------------: |
+| TWK             |      30      |      150      |       **65**       |
+| TIU             |      35      |      175      |       **80**       |
+| TKP             |      45      |      225      |      **166**      |
 | **Total** | **110** | **550** | semua subtes harus lolos |
 
 Aturan dibaca dari `exam_config.json`, bukan ditulis di kode, jadi formasi lain cukup menambah konfigurasi.
@@ -88,15 +67,15 @@ Aturan dibaca dari `exam_config.json`, bukan ditulis di kode, jadi formasi lain 
 
 ## `[ 04 ]` TECH STACK
 
-| Lapisan | Teknologi |
-|---|---|
-| Framework | Flutter 3.35+ · Dart 3.8 |
-| State | Riverpod |
-| Navigasi | go_router |
-| Database | Drift (SQLite) |
-| Login | Firebase Auth + Google Sign-In |
+| Lapisan    | Teknologi                              |
+| ---------- | -------------------------------------- |
+| Framework  | Flutter 3.35+ · Dart 3.8              |
+| State      | Riverpod                               |
+| Navigasi   | go_router                              |
+| Database   | Drift (SQLite)                         |
+| Login      | Firebase Auth + Google Sign-In         |
 | Notifikasi | flutter_local_notifications + timezone |
-| Font | Plus Jakarta Sans · Source Serif 4 |
+| Font       | Plus Jakarta Sans · Source Serif 4    |
 
 ---
 
@@ -169,13 +148,13 @@ cd app           && flutter test
 
 Logika penentu hasil (skor, ambang, jam, soal acak, streak, validasi) diuji tanpa database maupun UI. Vektor uji wajib:
 
-| Kasus | TWK | TIU | TKP | Lulus |
-|---|:-:|:-:|:-:|:-:|
-| Semua kosong | 0 | 0 | 0 | ✘ |
-| Tepat di batas | 65 | 80 | 166 | ✔ |
-| TKP kurang 1 poin | 65 | 80 | 165 | ✘ |
-| Total tinggi, TWK kurang | 60 | 175 | 225 | ✘ |
-| Sempurna | 150 | 175 | 225 | ✔ |
+| Kasus                    | TWK | TIU | TKP | Lulus |
+| ------------------------ | :-: | :-: | :-: | :---: |
+| Semua kosong             |  0  |  0  |  0  |  ✘  |
+| Tepat di batas           | 65 | 80 | 166 |  ✔  |
+| TKP kurang 1 poin        | 65 | 80 | 165 |  ✘  |
+| Total tinggi, TWK kurang | 60 | 175 | 225 |  ✘  |
+| Sempurna                 | 150 | 175 | 225 |  ✔  |
 
 ---
 
@@ -195,22 +174,14 @@ Logika penentu hasil (skor, ambang, jam, soal acak, streak, validasi) diuji tanp
 > Program Studi Teknik Informatika · Fakultas Teknik · **Universitas Malikussaleh**
 > Dosen pengampu: **Muqti Kamal**
 
-| Nama | NIM |
-|---|---|
-| _isi nama_ | _isi NIM_ |
-| _isi nama_ | _isi NIM_ |
-| _isi nama_ | _isi NIM_ |
-| _isi nama_ | _isi NIM_ |
-| _isi nama_ | _isi NIM_ |
+| Nama                     | NIM           |
+| ------------------------ | ------------- |
+| _Alam Fahlevi Pranata_ | _240170076_ |
+| Nazwa Dwi Kirani         | 240170083     |
+| Luthfiah Putri           | 240170084     |
+| Muthia Zahira            | 240170090     |
+| Rahma Fadhillah          | 240170095     |
 
 ---
 
 <div align="center">
-
-`▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓`
-
-**`> GAME OVER? TIDAK. TRY AGAIN._`**
-
-<sub>Dibuat dengan Flutter · Belajar dulu, ambang menyusul.</sub>
-
-</div>
