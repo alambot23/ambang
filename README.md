@@ -198,13 +198,13 @@ Logika penentu hasil (skor, ambang, jam, soal acak, streak, validasi) diuji tanp
 > Program Studi Teknik Informatika · Fakultas Teknik · **Universitas Malikussaleh**
 > Dosen pengampu: **Muqti Kamal**
 
-| No | Nama | NIM |
+| No | Nama | - |
 |:-:|---|:-:|
-| 1 | **Alam Fahlevi Pranata** | `240170076` |
-| 2 | **Nazwa Dwi Kirani** | `240170083` |
-| 3 | **Luthfiah Putri** | `240170084` |
-| 4 | **Muthia Zahira** | `240170090` |
-| 5 | **Rahma Fadhillah** | `240170095` |
+| 1 | **Alam Fahlevi Pranata** | `-` |
+| 2 | **Nazwa Dwi Kirani** | `-` |
+| 3 | **Luthfiah Putri** | `-` |
+| 4 | **Muthia Zahira** | `-` |
+| 5 | **Rahma Fadhillah** | `-` |
 
 ---
 
